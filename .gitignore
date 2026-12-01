@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.ccache
+*.json
+*.csv
+!requirements.txt
